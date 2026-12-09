@@ -1,6 +1,7 @@
 ---
 name: e2e-seo-assistant
-description: Runs a full SEO pass on one site from Search Console, a crawl export
+description: >-
+  Runs a full SEO pass on one site from Search Console, a crawl export
   and target keywords: technical health, on-page fixes, CTR and striking-distance
   pages, prune candidates, content gaps and one content brief. Use when asked
   for an SEO audit or which pages to fix, prune or write next. Not for keyword overlap between our own pages (use
